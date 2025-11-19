@@ -1,0 +1,24 @@
+.theme-toggle {
+  position: relative;
+  width: 50px;
+  height: 50px;
+  border: 2px solid var(--text-primary);
+  background: var(--bg-primary);
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.theme-toggle:hover {
+  transform: rotate(15deg) scale(1.1);
+  border-color: var(--accent-primary);
+}
+
+.theme-toggle:active {
+  transform: rotate(-15deg) scale(0.95);
+}
